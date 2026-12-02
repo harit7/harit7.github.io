@@ -90,3 +90,10 @@ Excluded from the Jekyll build via `_config.yml`, so it never becomes a public p
   6. What would you want Paperena to do about it? Features, checks, anything. (long answer, optional)
   7. One line on how you'd use it or how you'd like to collaborate (optional)
   8. Anything else (optional)
+
+### 2026-12-02
+- F-18 (Paperena) PDF replaced with the final workshop version (`~/Downloads/paperena_paper_ws_final.pdf`, 27 pages, 3.6M).
+  Same filename `assets/pdf/paperena-neurips26-ai4science-ws.pdf`, so `papers.json` is unchanged.
+- F-17 (Don't Be Choosy) PDF replaced with the arXiv version (`~/Downloads/paper_relative_uncertainty_ARXIV (2).pdf`, 29 pages, 808K).
+  Same filename `assets/pdf/pairscore-emnlp26-uncertainlp-ws.pdf`, so `papers.json` is unchanged. Note the filename still says
+  `emnlp26-uncertainlp-ws` although the file is now the longer arXiv version, not the camera-ready.
